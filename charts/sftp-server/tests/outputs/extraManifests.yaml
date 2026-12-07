@@ -12,6 +12,7 @@ metadata:
 data:
   users.conf: |
     demo:demo:::upload
+
 ---
 # Source: sftp-server/templates/extra-manifests.yaml
 apiVersion: v1
@@ -20,6 +21,8 @@ data:
 kind: ConfigMap
 metadata:
   name: sftp-extra-1
+
+
 ---
 # Source: sftp-server/templates/extra-manifests.yaml
 apiVersion: v1
@@ -28,6 +31,8 @@ data:
 kind: ConfigMap
 metadata:
   name: sftp-extra-2
+
+
 ---
 # Source: sftp-server/templates/service.yaml
 apiVersion: v1
@@ -49,6 +54,7 @@ spec:
   selector:
     app.kubernetes.io/name: sftp-server
     app.kubernetes.io/instance: release-name
+
 ---
 # Source: sftp-server/templates/deployment.yaml
 apiVersion: apps/v1

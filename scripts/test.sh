@@ -12,7 +12,7 @@ for dir in charts/*; do
 
 	for file in *yaml; do
 		echo "helm ${file}"
-		go tool helm.sh/helm/v3/cmd/helm template ../../ -f "${file}" --include-crds --namespace test-namespace > "../outputs/${file}"
+		go tool helm.sh/helm/v4/cmd/helm template ../../ -f "${file}" --include-crds --namespace test-namespace > "../outputs/${file}"
 	done
 	cd -
 done
